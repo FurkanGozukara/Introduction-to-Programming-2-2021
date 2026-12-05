@@ -1,5 +1,7 @@
 # C# Programming (Advanced/Intermediate) Full Course 👨‍💻 (FREE)
 
+**Lecture pages with chapter notes and full transcripts on furkangozukara.com:** [C# Programming (Intermediate) - Lecture 1: Method Overriding, Access Modifiers, Non/Static, Tuples](https://furkangozukara.com/videos/c-programming-intermediate-lecture-1-method-overriding-access/) · [C# Programming (Intermediate) - Lecture 10: Entity Framework Search, Multithreading Synchronization](https://furkangozukara.com/videos/c-programming-intermediate-lecture-10-entity-framework-search/) · [C# Programming (Intermediate) - Lecture 11: Multithreading by Using Tasks, Thread Safety, Locking](https://furkangozukara.com/videos/c-programming-intermediate-lecture-11-multithreading-by-using-tasks/)
+
 Remastered videos of this course are available on https://www.youtube.com/@CodeInNet
 
 The remastered video playlist : https://www.youtube.com/playlist?list=PLdCdTIJgqkdGHoXqOVInDRQ5WwYFmx27e
